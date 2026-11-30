@@ -14,17 +14,19 @@ const ad = ADS.find(a => (a.video || '').endsWith('/' + slug + '.mp4'));
 if (!ad) throw new Error('ad not found: ' + slug);
 const [brand, product = ''] = String(ad.credit || '').split(' · ');
 const src = path.join(site, ad.video);
-// Videos live in the media repo (github.com/ansarjawad/cookshipcreatives-media, served at media.cookshipcreatives.com), not in the site repo.
+// Videos live in two media repos, not in the site repo: ansarjawad/cookshipcreatives-media (media.cookshipcreatives.com) and ansarjawad/cookshipcreatives-media-2 (media2.cookshipcreatives.com, newer ads). Each is tried in turn.
 if (!fs.existsSync(src)) {
   fs.mkdirSync(path.dirname(src), { recursive: true });
   const rel = ad.video.replace(/^assets\//, '');
   const tries = [
     () => execSync(`curl -fsSL --retry 3 -o "${src}" "https://media.cookshipcreatives.com/${rel}"`, { stdio: 'inherit' }),
     () => execSync(`curl -fsSL --retry 3 -o "${src}" "https://cookshipcreatives-media.pages.dev/${rel}"`, { stdio: 'inherit' }),
-    () => { // GitHub fallback: fetch just this one file from the media repo
+    () => execSync(`curl -fsSL --retry 3 -o "${src}" "https://media2.cookshipcreatives.com/${rel}"`, { stdio: 'inherit' }),
+    () => execSync(`curl -fsSL --retry 3 -o "${src}" "https://cookshipcreatives-media-2.pages.dev/${rel}"`, { stdio: 'inherit' }),
+    ...['cookshipcreatives-media', 'cookshipcreatives-media-2'].map(repo => () => { // GitHub fallback: fetch just this one file from a media repo
       const d = fs.mkdtempSync('/tmp/media-');
-      execSync(`git clone -q --depth 1 --filter=blob:none --sparse https://github.com/ansarjawad/cookshipcreatives-media "${d}" && git -C "${d}" sparse-checkout set --no-cone "${rel}" && cp "${d}/${rel}" "${src}"`, { stdio: 'inherit' });
-    },
+      execSync(`git clone -q --depth 1 --filter=blob:none --sparse https://github.com/ansarjawad/${repo} "${d}" && git -C "${d}" sparse-checkout set --no-cone "${rel}" && cp "${d}/${rel}" "${src}"`, { stdio: 'inherit' });
+    }),
   ];
   for (const t of tries) { try { t(); if (fs.existsSync(src) && fs.statSync(src).size > 100000) break; } catch (e) { console.error('media fetch failed, trying next:', e.message.split('\n')[0]); } }
   if (!fs.existsSync(src)) throw new Error('video not found locally or in the media repo: ' + ad.video);
