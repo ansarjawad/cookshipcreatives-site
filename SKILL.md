@@ -5,7 +5,7 @@ description: "Post one ad from the Cookshipcreatives ad library to all 7 social 
 
 # Daily ad posting (Cookshipcreatives)
 
-One run = ONE ad posted once to each of the 7 Cookshipcreatives pages. There are THREE runs a day (three scheduled tasks, 5 hours apart: 17:13, 22:13 and 03:13 Pakistan time), so three new ads go out daily: an ad already posted earlier today is never a reason to skip a run; always post the next ad not in posted.json. Never post anything twice.
+One run = ONE ad posted once to each of the 7 Cookshipcreatives pages. There are THREE runs a day (three scheduled tasks, 5 hours apart: 17:13, 22:13 and 03:13 Pakistan time), so three new ads go out daily: an ad already posted earlier today is never a reason to skip a run; always post the next ad that has no row in the Notion Social Ad Posting Log. Never post anything twice.
 
 ## Two standing rules from the user (Nov 25 2026)
 1. **Fully automatic, no questions.** Run the whole workflow end to end (pick, render, split, claim in the Notion log, captions, duplicate check, post on all 7 platforms, log, report) without asking the user for permission or confirmation at any step. Don't stop to ask "should I post?", "which ad?", "small file or not?" etc.: decide by this skill and carry on. If a platform can't be done (wrong account, login page, captcha, upload failure), skip that platform, log `blocked: <reason>`, continue with the rest, and mention it in the report. Report afterwards in Roman Urdu. Deleting existing posts is not part of this workflow: if a fix would need a delete, report it instead.
