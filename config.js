@@ -220,6 +220,19 @@ const ADS = [
   { stage:"Ex", format:"Musical ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/menerals-swing-the-hammer.mp4", title:"Swing It Like Before", credit:"Menerals · mineral supplement for men", vertical:true },
   { stage:"Ev", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/primal-storm-timeline.mp4", title:"Morning Wood in Three Days", credit:"Primal Storm · men's vitality supplement", vertical:true },
   { stage:"T", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-frozen-three-feet-away.mp4", title:"Frozen Three Feet Away", credit:"RESILIA · men's story ad", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-13-years-came-out-better.mp4", title:"13 Years Inside, Came Out Better", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-not-taking-you-looking-like-that.mp4", title:"Not Taking You Looking Like That", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-my-dads-type-at-the-anniversary.mp4", title:"My Dad's Type at the Anniversary", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-best-friend-two-years-silence.mp4", title:"Best Friend, Two Years of Silence", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-stepmoms-christmas-morning-text.mp4", title:"Stepmom's Christmas Morning Text", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-he-cheated-with-my-sister.mp4", title:"He Cheated With My Sister", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-nobody-in-the-family-is-fat.mp4", title:"Nobody in the Family Is Fat", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-my-46-year-old-sister.mp4", title:"My 46-Year-Old Sister", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-denise-and-carolyn.mp4", title:"Denise and Carolyn, Twelve Months Later", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-she-was-28-i-was-52.mp4", title:"She Was 28, I Was 52", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-husband-two-years-silence.mp4", title:"Husband, Two Years of Silence", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-walked-in-on-my-stepmom.mp4", title:"Walked In on My Stepmom", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-my-brother-marries-my-ex.mp4", title:"My Brother Marries My Ex-Wife", credit:"RESILIA · softgel supplement", vertical:true },
 ];
 
 /* Packages: ads per buying stage in "split" (Trigger, Exploration, Evaluation, Purchase) */
