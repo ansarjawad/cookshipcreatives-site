@@ -27,17 +27,39 @@ Never claim Cookshipcreatives made the ad. Frame is "Ad we love: BRAND". No link
    - `The payoff:` from structure: Payoff
    - `The product:` when it arrives (structure: Product) and what it answers
    - `The promise:` from message
-6. CTA `Want animated ads like this for your brand? Link in bio.` (LinkedIn: `Visit our page.`)
+6. CTA `Want animated ads like this for your <INDUSTRY> brand? Link in bio.` (LinkedIn: `Visit our page.`). See "Industry in the CTA" below.
 7. Hashtags: `#animatedads #3danimation #dtcbrands #adcreative` + one format/style tag (#musicalads for sung ads).
+
+## Industry in the CTA (approved by the user, Nov 30 2026)
+Every CTA on every platform names the ad's industry, for search (SEO, GEO, AEO) and so the right buyer sees himself in it: `Want animated ads like this for your <INDUSTRY> brand?`.
+Take the industry from the ad's `industry` field in `config.js` on `main` (the website's industry filter), never guess it from the product. Write it in lowercase, as below:
+
+| config.js industry | CTA text |
+|---|---|
+| Health & wellness | health and wellness brand |
+| Oral care | oral care brand |
+| Skincare & beauty | skincare and beauty brand |
+| Food & drink | food and drink brand |
+| Fashion | fashion brand |
+| Home & kitchen | home and kitchen brand |
+| Pets | pet brand |
+| Apps & tech | tech brand |
+| Sleep | sleep brand |
+| Garden & outdoors | garden and outdoors brand |
+| Books & stationery | books and stationery brand |
+| Automotive | automotive brand |
+
+A new industry not in this table: lowercase it, write `and` for `&`, and add `brand`. If an ad has no industry field, use `your brand` and log `no industry`.
+The longer CTA counts toward each platform limit: make room in the body, never cut the CTA.
 
 ## Per platform (limits for free accounts; use close to the max the data allows, never exceed)
 - Instagram: 2,200 chars. Sections as above. Aim 2,100-2,200 (the first ~125 chars show before "more", so the hook line must sit in them).
 - Facebook: same text as Instagram without the emoji (limit 63,206, we mirror Instagram).
 - TikTok: 4,000. Same content as ONE flow of paragraphs (no label lines), plus `The hook has three layers.` (visual, spoken, `Why the hook stops the scroll:` from hookWhy), the journey stage line, `The ending` (structure: Resolution), and `The pattern worth studying:` a one-sentence takeaway. CTA + hashtags in the last paragraph.
-- YouTube: title `Ad we love: BRAND <emoji> <hook phrase> | Ad Breakdown` (under 100 chars, no #). Description (5,000): the long structure above, the three hook layers, journey stage, then `STRUCTURE` with the website's timeline (`0:00 Hook: ...` one line per stage, text from breakdowns.js structure), the pattern line, `Want animated ads like this for your brand? Check our channel page.`, then `#shorts` + hashtags. Not made for kids.
+- YouTube: title `Ad we love: BRAND <emoji> <hook phrase> | Ad Breakdown` (under 100 chars, no #). Description (5,000): the long structure above, the three hook layers, journey stage, then `STRUCTURE` with the website's timeline (`0:00 Hook: ...` one line per stage, text from breakdowns.js structure), the pattern line, `Want animated ads like this for your <INDUSTRY> brand? Check our channel page.`, then `#shorts` + hashtags. Not made for kids.
 - LinkedIn: 3,000. Long structure, journey stage, `The ending`, `The pattern worth studying`, `Visit our page.`, no hashtags needed.
-- X: 280. `Ad we love: BRAND`, the hook quote, one sentence of breakdown (awareness + the obstacle), `Want ads like this? Link in our profile.` No hashtags.
-- Threads: 500. Line 1 `Ad we love: BRAND, product.`, the hook quote plus one recognition sentence, an `AD BREAKDOWN.` paragraph (desire, awareness, obstacle in plain sentences), `Want animated ads like this? Link in bio.`
+- X: 280. `Ad we love: BRAND`, the hook quote, one sentence of breakdown (awareness + the obstacle), `Want ads like this for your <INDUSTRY> brand? Link in our profile.` No hashtags.
+- Threads: 500. Line 1 `Ad we love: BRAND, product.`, the hook quote plus one recognition sentence, an `AD BREAKDOWN.` paragraph (desire, awareness, obstacle in plain sentences), `Want animated ads like this for your <INDUSTRY> brand? Link in bio.`
 
 ## Checks before posting
 Count characters of every caption and confirm each is under its limit. Reread each for forbidden vault data, links, "we made", and AI-sounding patterns. Fix and recount.
