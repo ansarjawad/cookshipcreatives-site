@@ -233,6 +233,7 @@ const ADS = [
   { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-husband-two-years-silence.mp4", title:"Husband, Two Years of Silence", credit:"RESILIA · softgel supplement", vertical:true },
   { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-walked-in-on-my-stepmom.mp4", title:"Walked In on My Stepmom", credit:"RESILIA · softgel supplement", vertical:true },
   { stage:"Ex", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-my-brother-marries-my-ex.mp4", title:"My Brother Marries My Ex-Wife", credit:"RESILIA · softgel supplement", vertical:true },
+  { stage:"Ev", format:"Mascot ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-dont-get-scammed.mp4", title:"Don't Get Scammed", credit:"RESILIA · oil of oregano softgels", vertical:true },
 ];
 
 /* Packages: ads per buying stage in "split" (Trigger, Exploration, Evaluation, Purchase) */
