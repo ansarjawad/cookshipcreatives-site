@@ -519,6 +519,8 @@ const art = (src, cls="") => `<span class="art ph ${cls}"><img src="${esc(src||"
 /* logo: use the uploaded logo if present */
 if(SITE.logo){ const probe = new Image(); probe.onload = () => document.querySelectorAll("img.logo").forEach(i => i.src = SITE.logo); probe.src = SITE.logo; }
 
+const MEDIA = "https://media.cookshipcreatives.com/";
+const mediaSrc = s => /^assets\/ads\/.*\.mp4(\?|$)/i.test(s || "") ? MEDIA + s.replace(/^assets\//, "") : s;
 function videoEl(src, label, vertical, poster){
   const box = document.createElement("div");
   box.className = "video" + (vertical ? " vertical" : "");
@@ -532,7 +534,7 @@ function videoEl(src, label, vertical, poster){
   b.addEventListener("click", () => {
     if(isFile){
       const v = document.createElement("video");
-      v.src = src; v.poster = thumb; v.playsInline = true; v.preload = "auto";
+      v.src = mediaSrc(src); v.poster = thumb; v.playsInline = true; v.preload = "auto";
       v.setAttribute("aria-label", label);
       const tap = document.createElement("button"); tap.type = "button"; tap.className = "tap";
       const bar = document.createElement("span"); bar.className = "bar"; bar.innerHTML = "<i></i>";

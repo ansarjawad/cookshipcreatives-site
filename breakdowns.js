@@ -4247,5 +4247,102 @@ const BREAKDOWNS = {
   ],
   "hook": "Sees: A faceless hypnotist swings a pocket watch beside a lamp, smashes it with a hammer, then holds up red headphones. Text: \"Hypnotized / no no no / of hypnosis / this kind\". Hears: \"Have you ever hypnotized yourself? No, no, no! Not this kind of hypnosis. This kind.\"",
   "hookWhy": "A cliché watch is smashed on screen, so people stay to see 'this kind'. It targets the curious broadly, not a named person, which is a weak spot."
- }
+ },
+"assets/ads/flakes-dandruff-fungus.mp4": {
+ "who": "Men who have dandruff and have already tried several shampoos",
+ "moment": "In the bathroom, flakes on a dark top, wondering why nothing works",
+ "feeling": "Frustration, then relief",
+ "intensity": "Medium",
+ "felt": "Public",
+ "desire": "Cleanliness",
+ "desire2": "Social approval",
+ "message": "Dandruff is a fungus problem, and Flakes uses double the anti-fungal ingredient to treat it.",
+ "hookLayers": {
+  "visual": "A worried clay man with flakes on his sweater, then a macro clay scalp with falling flakes",
+  "text": "Dandruff means / but that's usually / your scalp is dry",
+  "spoken": "Most people think dandruff means your scalp is dry, but that's usually not the real problem."
+ },
+ "awareness": "Problem aware",
+ "journey": "Exploration",
+ "structure": [
+  [
+   "0:00–0:37",
+   "Problem and myth",
+   "Dry-scalp myth, fungus on oil, products feed it, pile of bottles"
+  ],
+  [
+   "0:37–0:44",
+   "Product reveal",
+   "Flakes bottles"
+  ],
+  [
+   "0:44–0:49",
+   "How it fights",
+   "Double anti-fungal, soothing conditioner, clean scalp"
+  ],
+  [
+   "0:49–0:58",
+   "Result",
+   "Hair looks thicker, normal scalp, cafe scene"
+  ],
+  [
+   "0:58–1:10",
+   "Close",
+   "Different approach, checklist end card"
+  ]
+ ],
+ "hook": "Sees: A worried clay man with flakes on his sweater, then a macro clay scalp with falling flakes. Text: \"Dandruff means / but that's usually / your scalp is dry\". Hears: \"Most people think dandruff means your scalp is dry, but that's usually not the real problem.\"",
+ "hookWhy": "It challenges a belief the viewer holds, and the flaky man shows the exact person it targets. The emotion is mild until the fungus appears."
+},
+"assets/ads/menerals-swing-the-hammer.mp4": {
+ "who": "Men in their 40s to 60s who feel weaker than their fathers and worry about getting older",
+ "moment": "At home, struggling with groceries or stairs, comparing himself to the men before him",
+ "feeling": "Shame, then pride",
+ "intensity": "Medium",
+ "felt": "Private",
+ "desire": "To be superior / win",
+ "desire2": "Survival & enjoying life",
+ "message": "Modern food is stripped of minerals, so Menerals puts back zinc, magnesium and boron.",
+ "hookLayers": {
+  "visual": "A Roman, a Viking, a cowboy and a steelworker in a dusk carnival around a high-striker game",
+  "text": "A Roman marched twenty miles a day",
+  "spoken": "Sung: a Roman marched twenty miles a day with sixty pounds on his back."
+ },
+ "awareness": "Unaware",
+ "journey": "Exploration",
+ "structure": [
+  [
+   "0:00–0:27",
+   "Legends",
+   "Roman, Viking, cowboy, granddad: every strong man in history"
+  ],
+  [
+   "0:27–0:44",
+   "The problem",
+   "Dale can't ring the bell or carry the groceries, the study says it is dropping"
+  ],
+  [
+   "0:44–1:10",
+   "Why",
+   "Milled grain, depleted soil, bigger yields"
+  ],
+  [
+   "1:10–1:23",
+   "Proof",
+   "Boston study, men measured year by year"
+  ],
+  [
+   "1:23–1:37",
+   "The fix",
+   "Dale puts back what they took out: two capsules with his meal"
+  ],
+  [
+   "1:37–1:59",
+   "Payoff",
+   "The legends cheer, Dale rings the bell, bottle shot"
+  ]
+ ],
+ "hook": "Sees: A Roman, a Viking, a cowboy and a steelworker in a dusk carnival around a high-striker game. Text: \"A Roman marched twenty miles a day\". Hears: \"Sung: a Roman marched twenty miles a day with sixty pounds on his back.\"",
+ "hookWhy": "A song and a parade of legends are enjoyable even before the viewer knows it is an ad. It does not name the problem or the target man until about 25 seconds in, so the hook is entertainment, not a problem call-out."
+}
 };

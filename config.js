@@ -216,6 +216,8 @@ const ADS = [
   { stage:"Ev", format:"Educational ads", visual:"3D animation", industry:"Oral care", video:"assets/ads/ecobrightsmile-four-ingredients.mp4", title:"Four Ingredients", credit:"ECO BRIGHT SMILE · teeth whitening powder", vertical:true },
   { stage:"T", format:"Musical ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/primal-queen-queen-back.mp4", title:"Queen Back", credit:"PRIMAL QUEEN · beef organ capsules", vertical:true },
   { stage:"Ex", format:"Explainer ads", visual:"Cinematic silhouette", industry:"Apps & tech", video:"assets/ads/mmmanifest-hypnosis.mp4", title:"Have You Ever Hypnotized Yourself?", credit:"mmmanifest \u00b7 personalized hypnosis audio", vertical:true },
+  { stage:"Ex", format:"Explainer ads", visual:"Claymation", industry:"Skincare & beauty", video:"assets/ads/flakes-dandruff-fungus.mp4", title:"Dandruff Is Not Dry Skin", credit:"Flakes · men's anti-dandruff shampoo", vertical:true },
+  { stage:"Ex", format:"Musical ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/menerals-swing-the-hammer.mp4", title:"Swing It Like Before", credit:"Menerals · mineral supplement for men", vertical:true },
 ];
 
 /* Packages: ads per buying stage in "split" (Trigger, Exploration, Evaluation, Purchase) */
