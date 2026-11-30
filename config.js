@@ -219,6 +219,7 @@ const ADS = [
   { stage:"Ex", format:"Explainer ads", visual:"Claymation", industry:"Skincare & beauty", video:"assets/ads/flakes-dandruff-fungus.mp4", title:"Dandruff Is Not Dry Skin", credit:"Flakes · men's anti-dandruff shampoo", vertical:true },
   { stage:"Ex", format:"Musical ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/menerals-swing-the-hammer.mp4", title:"Swing It Like Before", credit:"Menerals · mineral supplement for men", vertical:true },
   { stage:"Ev", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/primal-storm-timeline.mp4", title:"Morning Wood in Three Days", credit:"Primal Storm · men's vitality supplement", vertical:true },
+  { stage:"T", format:"Story ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-frozen-three-feet-away.mp4", title:"Frozen Three Feet Away", credit:"RESILIA · men's story ad", vertical:true },
 ];
 
 /* Packages: ads per buying stage in "split" (Trigger, Exploration, Evaluation, Purchase) */
