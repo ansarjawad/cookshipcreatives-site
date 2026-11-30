@@ -23,7 +23,7 @@ if (!fs.existsSync(src)) {
     () => execSync(`curl -fsSL --retry 3 -o "${src}" "https://cookshipcreatives-media.pages.dev/${rel}"`, { stdio: 'inherit' }),
     () => { // GitHub fallback: fetch just this one file from the media repo
       const d = fs.mkdtempSync('/tmp/media-');
-      execSync(`git clone -q --depth 1 --filter=blob:none --sparse https://github.com/ansarjawad/cookshipcreatives-media "${d}" && git -C "${d}" sparse-checkout set "${rel}" && cp "${d}/${rel}" "${src}"`, { stdio: 'inherit' });
+      execSync(`git clone -q --depth 1 --filter=blob:none --sparse https://github.com/ansarjawad/cookshipcreatives-media "${d}" && git -C "${d}" sparse-checkout set --no-cone "${rel}" && cp "${d}/${rel}" "${src}"`, { stdio: 'inherit' });
     },
   ];
   for (const t of tries) { try { t(); if (fs.existsSync(src) && fs.statSync(src).size > 100000) break; } catch (e) { console.error('media fetch failed, trying next:', e.message.split('\n')[0]); } }
