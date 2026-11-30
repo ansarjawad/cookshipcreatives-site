@@ -4344,5 +4344,56 @@ const BREAKDOWNS = {
  ],
  "hook": "Sees: A Roman, a Viking, a cowboy and a steelworker in a dusk carnival around a high-striker game. Text: \"A Roman marched twenty miles a day\". Hears: \"Sung: a Roman marched twenty miles a day with sixty pounds on his back.\"",
  "hookWhy": "A song and a parade of legends are enjoyable even before the viewer knows it is an ad. It does not name the problem or the target man until about 25 seconds in, so the hook is entertainment, not a problem call-out."
-}
+},
+ "assets/ads/primal-storm-timeline.mp4": {
+  "who": "Men in their 40s to 60s whose drive and energy have dropped, and who worry about their partner",
+  "moment": "At home in the morning, tired and flat, noticing he no longer feels like the man he was with his wife",
+  "feeling": "Shame and worry, then pride and desire",
+  "intensity": "High",
+  "felt": "Private",
+  "desire": "Love & companionship",
+  "desire2": "To be superior / win",
+  "message": "Five Nigerian herbs in three capsules a day bring back drive and a loving marriage.",
+  "hookLayers": {
+   "visual": "A jointed wind-up man leans over his wife in a blue bedroom, then slumps at breakfast under a storm cloud",
+   "text": "Every morning / fog / wired",
+   "spoken": "This is what would happen if you took Primal Storm every morning for just two weeks."
+  },
+  "awareness": "Product aware",
+  "journey": "Evaluation",
+  "structure": [
+   [
+    "0:00–0:17",
+    "Hook and first fix",
+    "Night bed, foggy coffee, mind clears"
+   ],
+   [
+    "0:17–0:44",
+    "First changes",
+    "Three days, five days, mirror, wife looks at him"
+   ],
+   [
+    "0:44–1:00",
+    "Two-week payoff",
+    "Reaching for her, multiple rounds, wife asks what he took"
+   ],
+   [
+    "1:00–1:26",
+    "The five herbs",
+    "Roots, elders, lab machine, each herb in turn"
+   ],
+   [
+    "1:26–1:35",
+    "Simple routine",
+    "Three capsules every morning"
+   ],
+   [
+    "1:35–1:47",
+    "Proof and offer",
+    "10,000 men, buy two get one free, 60-day guarantee"
+   ]
+  ],
+  "hook": "Sees: A jointed wind-up man leans over his wife in a blue bedroom, then slumps at breakfast under a storm cloud. Text: \"Every morning / fog / wired\". Hears: \"This is what would happen if you took Primal Storm every morning for just two weeks.\"",
+  "hookWhy": "It states the product and a result in the first line, and the foggy cloud shows the target man's problem. It does not show the wife's reaction until later, so the emotional hook is slower."
+ }
 };
