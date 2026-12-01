@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Health & wellness",
+  "slug": "health-and-wellness",
+  "count": 61
+ },
+ {
+  "name": "Oral care",
+  "slug": "oral-care",
+  "count": 13
+ },
+ {
+  "name": "Skincare & beauty",
+  "slug": "skincare-and-beauty",
+  "count": 8
+ },
+ {
+  "name": "Food & drink",
+  "slug": "food-and-drink",
+  "count": 4
+ },
+ {
+  "name": "Fashion",
+  "slug": "fashion",
+  "count": 3
+ },
+ {
+  "name": "Home & kitchen",
+  "slug": "home-and-kitchen",
+  "count": 1
+ },
+ {
+  "name": "Pets",
+  "slug": "pets",
+  "count": 3
+ },
+ {
+  "name": "Apps & tech",
+  "slug": "apps-and-tech",
+  "count": 3
+ },
+ {
+  "name": "Sleep",
+  "slug": "sleep",
+  "count": 7
+ },
+ {
+  "name": "Garden & outdoors",
+  "slug": "garden-and-outdoors",
+  "count": 5
+ },
+ {
+  "name": "Books & stationery",
+  "slug": "books-and-stationery",
+  "count": 2
+ },
+ {
+  "name": "Automotive",
+  "slug": "automotive",
+  "count": 1
+ }
+]
