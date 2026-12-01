@@ -253,7 +253,7 @@ const ADS = [
   { stage:"Ex", format:"Explainer ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-im-your-ovaries.mp4", title:"I'm Your Ovaries", credit:"RESILIA · oil of oregano softgels", vertical:true },
   { stage:"Ev", format:"Explainer ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-twice-a-week.mp4", title:"Twice a Week", credit:"RESILIA · oil of oregano softgels", vertical:true },
   { stage:"Ev", format:"Explainer ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-two-oils-fourteen-days.mp4", title:"Two Oils, Fourteen Days", credit:"RESILIA · oil of oregano softgels", vertical:true },
-  { stage:"Ev", format:"Mascot ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-dont-get-scammed.mp4", title:"Don't Get Scammed", credit:"RESILIA · oil of oregano softgels", vertical:true },
+  { stage:"P", format:"Mascot ads", visual:"3D animation", industry:"Health & wellness", video:"assets/ads/resilia-dont-get-scammed.mp4", title:"Don't Get Scammed", credit:"RESILIA · oil of oregano softgels", vertical:true },
 ];
 
 /* Packages: ads per buying stage in "split" (Trigger, Exploration, Evaluation, Purchase) */
